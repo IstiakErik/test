@@ -16,6 +16,19 @@
 <body><div class="preloader" id="preloader"><div class="preloader-inner"><svg class="preloader-logo" viewBox="0 0 620 855" role="img" aria-label="Phizixness logo drawing itself">
 <defs><mask id="phiTrail"><path class="phi-mask-path" pathLength="100" d="M255 25 C125 70 60 215 88 358 C112 498 232 562 355 548 C492 533 588 432 578 295 C568 158 462 32 355 40 C318 43 298 82 296 160 L296 850"/></mask></defs>
 <image id="phiImg" href="images/logo-phi.svg" width="620" height="855" mask="url(#phiTrail)"/><use class="phi-final" href="#phiImg"/></svg></div></div>
+<div class="announce" id="announce"><span class="announce-dot"></span><p><strong>Under development</strong><span class="announce-sep">·</span>Phizixness is being built in the open — new pages and articles are on their way.</p><button class="announce-x" aria-label="Dismiss announcement" onclick="document.getElementById('announce').remove();document.querySelector('.site-header').style.top='0'">×</button></div>
+<style>
+.announce{position:fixed;inset:0 0 auto 0;z-index:55;height:40px;display:flex;align-items:center;justify-content:center;gap:10px;padding:0 44px;background:#0b0710;color:#f5eef3;font-family:'Plus Jakarta Sans',sans-serif;font-size:12.5px;letter-spacing:.04em;border-bottom:1px solid rgba(255,46,136,.35)}
+.announce p{margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce strong{text-transform:uppercase;letter-spacing:.16em;font-size:11px;color:#ff5aa5}
+.announce-sep{margin:0 8px;color:#ff2e88}
+.announce-dot{flex:0 0 auto;width:7px;height:7px;border-radius:50%;background:#ff2e88;animation:announcePulse 2s ease-in-out infinite}
+@keyframes announcePulse{0%,100%{opacity:1;box-shadow:0 0 0 0 rgba(255,46,136,.45)}50%{opacity:.65;box-shadow:0 0 0 6px rgba(255,46,136,0)}}
+.announce-x{position:absolute;right:14px;top:50%;transform:translateY(-50%);background:none;border:0;color:#b9a8bc;font-size:19px;line-height:1;cursor:pointer;padding:4px}
+.announce-x:hover{color:#fff}
+.site-header{top:40px}
+@media(max-width:640px){.announce{font-size:11.5px;padding:0 38px}.announce p{white-space:normal;text-align:center;line-height:1.35}}
+</style>
 <header class="site-header">
   <button class="icon-btn menu-btn" aria-label="Menu">☰</button>
   <a class="brand" href="index.html">Phizixness <span class="bangla">বাংলা</span></a>
